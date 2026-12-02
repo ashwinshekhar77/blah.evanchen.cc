@@ -37,7 +37,7 @@ There are two important subspaces associated to $T$ we'll define now.
 
 #todo[write a LOT of examples]
 
-The theorem @thm-linear-map-basis gives a picture @fig-linmap-basis
+Below, @thm-linear-map-basis gives a picture (@fig-linmap-basis )
 that shows how you can think about how this.
 
 #thm[Picking a basis for linear maps][
