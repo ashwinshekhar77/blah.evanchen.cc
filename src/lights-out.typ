@@ -230,7 +230,7 @@ At this point, the first advertised theorem, @thm-lights-num-solvable, is comple
   Combine @prop-lights-span with @prop-2-to-the-dim to conclude @thm-lights-num-solvable.
 ]
 
-== Every $3 times 3$ Lights Out puzzles has a unique solution
+== Every $3 times 3$ Lights Out puzzle has a unique solution
 
 In this section, we will still only focus on $n = 3$,
 but these results do _not_ generalize to all $n$.
