@@ -228,40 +228,6 @@ has to correspond to what you think of as the area of the parallelogram.#footnot
   and I don't want to turn it into measure theory class.)
 ]
 
-=== Distributive axiom: corresponds to parallelogram addition
-
-#todo[this probably needs better motivation, one way is to interpret via height to $bf(w)$]
-#todo[consider moving this after the other two axioms]
-
-In @fig-wedge-distrib1 we illustrate what the distributivity axiom
-$ bf(v)_1 and bf(w) + bf(v)_2 and bf(w) = (bf(v)_1 + bf(v)_2) and bf(w) $
-is saying:
-the two shaded areas in the left figure sum to the one on the right.
-
-#figure(
-  image("/figures/wedge-distrib1.svg", width: auto),
-  caption: [The blue regions and the green one have the same area.],
-) <fig-wedge-distrib1>
-
-You can verify this is true in a couple ways.
-If you think the area of a parallelogram as base times height,
-then using the $bf(w)$ as a base proves it.
-Alternatively, you can cut the little triangle in the bottom
-(formed by $bf(0)$, $bf(v)_1$ and $bf(v)_1+bf(v)_2$) and slide it upwards.
-
-Truthfully, we probably want to think a bit about cases because of the signed areas.
-For example, @fig-wedge-distrib2 shows another way to draw the picture.
-Here, in the left half, the light blue area is considered positive,
-and the dark blue area is considered negative.
-(In contrast, @fig-wedge-distrib1 was chosen to have all positive areas.)
-So they still sum up to the (positive) green area on the right, and we're okay.
-
-#figure(
-  image("/figures/wedge-distrib2.svg", width: auto),
-  caption: [The blue regions on the left still sum to the green one,
-    so long as we are accounting for _signed_ areas.],
-) <fig-wedge-distrib2>
-
 === Scaling axiom: corresponds to scaling the side of length
 
 The axiom
@@ -280,6 +246,69 @@ Alternatively, as we mentioned earlier in the chapter,
 anticommutativity also follows from just $bf(v) and bf(v) = 0$,
 which is the same as saying a degenerate parallelogram has no area.
 This may be more convincing to you if you don't like anticommutativity.
+
+=== Distributive axiom: corresponds to parallelogram addition
+
+This is the hardest axiom to see, so we take this in a few steps.
+
+#h4[The special case $bf(w) = bf(e)_1$]
+
+To draw a simple special case for motivation,
+let's first consider $bf(w) = bf(e)_1$.
+What's the area of parallelogram formed by a general vector $bf(v)$
+together with the unit vector $bf(e)_1$?
+Because it's base times height, and our base is a unit vector along the
+positive $x$-axis, that should just correspond to the $y$-coordinate of $bf(v)$.
+This is shown in @fig-wedge-distrib0.
+
+#figure(
+  image("/figures/wedge-distrib0.svg", width: auto),
+  caption: [The areas of the parallelograms here
+    are just the $y$-coordinates of the corresponding vectors.
+    The $y$-coordinates add, so the area of the blue regions
+    sums to the green one.],
+) <fig-wedge-distrib0>
+
+Hence,
+$ bf(v)_1 and bf(e)_1 + bf(v)_2 and bf(e)_1 = (bf(v)_1 + bf(v)_2) and bf(e)_1 $
+is saying that the $y$-coordinate of $bf(v)_1$
+plus the $y$-coordinate of $bf(v)_2$
+should equal the $y$-coordinate of $bf(v)_1 + bf(v)_2$.
+This is obviously true.
+
+#h4[The general parallelogram picture]
+
+The general case is the same idea, except we will want to
+view altitudes to $bf(w)$ rather than to the $x$-axis.
+Let's first see what the axiom says if we draw a general picture:
+following @fig-wedge-distrib1,
+we want the two shaded areas in the left figure sum to the one on the right.
+
+#figure(
+  image("/figures/wedge-distrib1.svg", width: auto),
+  caption: [The blue regions and the green one have the same area.],
+) <fig-wedge-distrib1>
+
+Using the base times height argument, this time to $bf(w)$,
+we get the same conclusion as in the earlier case.
+(Alternatively, one can be more geometric:
+you can cut the little triangle in the bottom,
+formed by $bf(0)$, $bf(v)_1$ and $bf(v)_1+bf(v)_2$,
+and slide it upwards.)
+
+#h4[Signed areas make all cases work out]
+Truthfully, we probably want to think a bit about cases because of the signed areas.
+For example, @fig-wedge-distrib2 shows another way to draw the picture.
+Here, in the left half, the light blue area is considered positive,
+and the dark blue area is considered negative.
+(In contrast, @fig-wedge-distrib1 was chosen to have all positive areas.)
+So they still sum up to the (positive) green area on the right, and we're okay.
+
+#figure(
+  image("/figures/wedge-distrib2.svg", width: auto),
+  caption: [The blue regions on the left still sum to the green one,
+    so long as we are accounting for _signed_ areas.],
+) <fig-wedge-distrib2>
 
 == $star.filled$ The cross products is $Lam^2 RR^3$ in disguise
 
