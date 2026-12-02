@@ -58,7 +58,7 @@ and then include the "official" definition in @sec-full-def-vspace.
 The determinant is a really thorny object.
 Sheldon Axler, the author of _Linear Algebra Done Right_,
 won an expository writing award for a paper#footnote[See
-  _Down with Determinants!_
+  _Down with Determinants!_,
   American Mathematical Monthly 102 (1995), 139-154.
   Linked at #link("https://www.axler.net/DwD.html").]
 on why determinants should be postponed as long as possible when teaching linear algebra.
