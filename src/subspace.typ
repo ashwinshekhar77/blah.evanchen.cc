@@ -22,7 +22,7 @@ but otherwise be rather boring.
 
   - The subset of polynomials $f$ in $PP_2$ that are even functions, meaning $f(x) = f(-x)$.\
     (In $PP_2$, this is equivalent to $b = 0$.)
-  - The subset of polynomials $f$ in $PP_2$ that are odd functions, meaning $f(x) = -f(x)$.\
+  - The subset of polynomials $f$ in $PP_2$ that are odd functions, meaning $f(x) = -f(-x)$.\
     (In $PP_2$, this is equivalent to $a = c = 0$.)
   - The subset of polynomials $f$ in $PP_2$ such that $x-3$ divides $f(x)$.
   - The subset of polynomials $f$ in $PP_2$ such that $f(2+i) = 0$.
@@ -30,7 +30,7 @@ but otherwise be rather boring.
 ]
 
 #exer[
-  Show that the subspaces in the previous example have dimension $2$, $2$, $2$, $1$, respectively.
+  Show that the subspaces in the previous example have dimension $2$, $1$, $2$, $1$, respectively.
 ]
 
 #example(title: [Example: Subspaces of $RR^n$])[
