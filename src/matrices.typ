@@ -61,7 +61,7 @@ even though it's slightly an abuse of notation..
 ) <fig-rotate-30>
 
 #example(title: [Example: Rotation matrix by $theta$])[
-  More generally, if we replace $30 degree$ replaced by any angle $theta$, we have
+  More generally, if we replace $30 degree$ by any angle $theta$, we have
   $ T = mat(cos theta, cos(theta+90 degree); sin theta, sin(theta+90 degree)). $
   So this is the matrix that corresponds to rotation.
   However, in the literature you will often see this rewritten as
