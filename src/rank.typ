@@ -77,7 +77,7 @@ I'll even draw a cartoon of it to make sure you remember.
   But we chose $ker T$ is the span of the _other_ basis vectors $bf(v)_(k+1)$, ..., $bf(v)_n$
   so this could only happen if all $a_i$ were $0$.
 
-  Hence, $bf(w)_i$ are linearly independent in $V$.
+  Hence, $bf(w)_i$ are linearly independent in $W$.
   By definition, they also span the subspace $im T$ of $W$,
   and we can complete it to a basis of $W$.
 ]
