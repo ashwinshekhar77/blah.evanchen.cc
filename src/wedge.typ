@@ -465,6 +465,26 @@ it actually lets us interpret linear independence in the following way.
 I want to stress that this is _not_ always a practical computational result.
 But it's good to know conceptually this is true.
 
+#proof[
+  First, suppose that the vectors were dependent, meaning that
+  $ c_1 bf(v)_1 + c_2 bf(v)_2 + ... + c_k bf(v)_k = bf(0) $
+  for some $c_i$, not all zero.
+  In the case $c_1 != 0$, this means that
+  $ bf(v)_1 = r_2 bf(v)_2 + r_3 bf(v)_3 + ... + r_k bf(v)_k $
+  where $r_2 = -c_2/c_1$, $r_3 = -c_3/c_1$, ..., $r_k = c_k/c_1$.
+  In that case,
+  $ (r_2 bf(v)_2 + ... + r_k bf(v)_k) and bf(v)_2 and ... and bf(v)_k $
+  is clearly $0$, because one can expand into $k-1$ wedges each with a repeated term.
+  This solves the case $c_1 != 0$, and all the other cases are done in exactly the same way.
+
+  Conversely, suppose the vectors are linearly independent.
+  Then we can extend $bf(v)_1$, ..., $bf(v)_k$ to a full basis of $V$
+  for some choice of $n-k$ other vectors by @thm-basis-completion.
+  Then $Lam^k V$ has an correct $binom(n,k)$-dimensional basis
+  which includes $bf(v)_1 and ... and bf(v)_k$ as one of the basis elements,
+  so in particular it cannot be zero.
+]
+
 #example[
   In $RR^3$, consider the following three vectors:
   $ bf(v)_1 = vec(1,2,3), #h(2em)
