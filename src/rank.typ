@@ -74,7 +74,7 @@ I'll even draw a cartoon of it to make sure you remember.
   $ bf(0) = sum_(i=1)^k a_i T(bf(v)_i)
     = T( sum_(i=1)^k a_i bf(v)_i ) $
   which would mean that the vector $sum_(i=1)^k a_i bf(v)_i$ was in $ker T$.
-  But we chose $ker T$ is the span of the _other_ basis vectors $bf(v)_(k+1)$, ..., $bf(v)_n$
+  But we chose $ker T$ as the span of the _other_ basis vectors $bf(v)_(k+1)$, ..., $bf(v)_n$
   so this could only happen if all $a_i$ were $0$.
 
   Hence, $bf(w)_i$ are linearly independent in $V$.
