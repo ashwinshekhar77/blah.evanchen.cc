@@ -57,8 +57,7 @@ And that is the definition of a determinant!
 Note in particular, this definition doesn't refer to a basis.
 (Even though in practice, when we actually try to calculate the determinant,
 we usually pick some basis first.)
-
-That means that when you are doing practical calculation,
+So when you are doing practical calculation,
 you can pick whichever basis is most convenient for you,
 and always get the same number no matter which one you pick.
 
@@ -88,6 +87,8 @@ and always get the same number no matter which one you pick.
     &+ a_(21) a_(32) a_(13) - a_(21) a_(12) a_(33) \
     &+ a_(31) a_(12) a_(23) - a_(31) a_(22) a_(13).  $
 ] <exer-3x3-bash>
+
+#todo[$PP_2 -> PP_2$ by $x |-> x+1$]
 
 == The determinant is multiplicative
 
