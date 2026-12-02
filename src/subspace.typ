@@ -22,7 +22,7 @@ but otherwise be rather boring.
 
   - The subset of polynomials $f$ in $PP_2$ that are even functions, meaning $f(x) = f(-x)$.\
     (In $PP_2$, this is equivalent to $b = 0$.)
-  - The subset of polynomials $f$ in $PP_2$ that are odd functions, meaning $f(x) = -f(x)$.\
+  - The subset of polynomials $f$ in $PP_2$ that are odd functions, meaning $f(x) = -f(-x)$.\
     (In $PP_2$, this is equivalent to $a = c = 0$.)
   - The subset of polynomials $f$ in $PP_2$ such that $x-3$ divides $f(x)$.
   - The subset of polynomials $f$ in $PP_2$ such that $f(2+i) = 0$.
