@@ -423,20 +423,6 @@ Let's do an example in $Lam^3 RR^3$.
 ]
 
 As you see, $Lam^3 RR^3$ is going to be one-dimensional; that is, $binom(3,3)=1$.
-
-#rmk[
-  There is of course a 3D analog to @sec-2d-wedge-area.
-  This time, the right way to think about
-  $ bf(v)_1 and bf(v)_2 and bf(v)_3 = -90 bf(e)_1 and bf(e)_2 and bf(e)_3 $
-  is that the parallelepiped made by $bf(v)_1 and bf(v)_2 and bf(v)_3$ has signed volume
-  equal to $-90$ times that of the unit cube $bf(e)_1 and bf(e)_2 and bf(e)_3$.
-
-  In this case, the "right-hand rule" is the convention that lets us describe
-  which volumes are positive and which ones are negative.
-  We content ourselves with just this remark rather than redoing the 3D version
-  of @sec-2d-wedge-area in full-blown detail.
-]
-
 In analogy to earlier, @thm-2-wedge-basis is true with $2$ replaced by $k$.
 
 #thm[
@@ -450,6 +436,42 @@ In analogy to earlier, @thm-2-wedge-basis is true with $2$ replaced by $k$.
 
 Again, we will have to defer the proof to @ch-pfwedge:
 this is a difficult proof and requires ideas we haven't introduced yet.
+
+== $star.filled$ Hypervolumes
+
+We showed pretty carefully in @sec-2d-wedge-area
+that $bf(v)_1 and bf(v)_2$ corresponds to a parallelogram area,
+albeit stopping short of real proofs because we didn't want to rigorously define the word "area".
+We mention briefly, just for motivation, that the same thing works for any $k > 2$.
+
+For example, take $k=3$.
+This time, the right way to think about
+from our earlier example is this:
+#idea[
+  The equation
+  $ bf(v)_1 and bf(v)_2 and bf(v)_3 = -90 bf(e)_1 and bf(e)_2 and bf(e)_3 $
+  should be thought of saying
+  the _parallelepiped_ made by $bf(v)_1 and bf(v)_2 and bf(v)_3$ has _signed volume_
+  equal to $-90$ times that of the unit cube $bf(e)_1 and bf(e)_2 and bf(e)_3$.
+]
+
+To elaborate on the two italicized words:
+
+- A _parallelepiped_#footnote[god this is impossible to spell]
+  formed by three vectors is the solid figure shown in the figure TODO.
+- For _signed volume_, the so-called "right-hand rule"
+  is used to choose plus versus minus.
+  You can look up the right-hand rule if you want,
+  but we won't elaborate on this further since it won't be relevant to us.
+
+In principle it would be possible to write a full analogy to
+@sec-2d-wedge-area for $k = 3$ as well.
+However, we won't do so in this book; that's too much 3D geometry.
+We're only using this volume stuff to help motivate these definitions, after all.
+
+For $k >= 4$, one replaces "area"/"volume" with "hypervolume"
+and "parallelogram"/"parallelepiped" with "parallelotope".
+I'm not even going to bother trying to draw 4D figures on 2D paper.
 
 == Linear independence via the wedge product
 
@@ -471,7 +493,7 @@ But it's good to know conceptually this is true.
   for some $c_i$, not all zero.
   In the case $c_1 != 0$, this means that
   $ bf(v)_1 = r_2 bf(v)_2 + r_3 bf(v)_3 + ... + r_k bf(v)_k $
-  where $r_2 = -c_2/c_1$, $r_3 = -c_3/c_1$, ..., $r_k = c_k/c_1$.
+  where $r_2 = -c_2/c_1$, $r_3 = -c_3/c_1$, ..., $r_k = -c_k/c_1$.
   In that case,
   $ (r_2 bf(v)_2 + ... + r_k bf(v)_k) and bf(v)_2 and ... and bf(v)_k $
   is clearly $0$, because one can expand into $k-1$ wedges each with a repeated term.
@@ -533,15 +555,30 @@ $ 109 vec(1,3,4) - 37 vec(10,1,11) - 29 vec(-9,10,1) = bf(0) $
 and you probably cannot guess these coefficients just by looking.
 So @thm-wedge-lin-indp is doing some real work here.
 
-This has a geometric interpretation that may be easier to think about.
-For example, if $k = 3$, the idea is that
+#remark[
+  The following geometric viewpoint may help with internalizing @thm-wedge-lin-indp.
+  Let's take $k=3$ and $V = RR^3$ for concreteness;
+  then consider the following chain of logic:
 
-- $bf(v)_1$, $bf(v)_2$, $bf(v)_3$ are linearly dependent if and only if
-  their span is less tha
+  Three vectors $bf(v)_1$, $bf(v)_2$, $bf(v)_3$ are linearly dependent \
+  $<==>$ $op("Span")(bf(v)_1, bf(v)_2, bf(v)_3)$ is contained in a two-dimensional plane \
+  $<==>$ The parallelepiped formed by $bf(v)_1$, $bf(v)_2$, $bf(v)_3$ is degenerate \
+  $<==>$ The parallelepiped formed by $bf(v)_1$, $bf(v)_2$, $bf(v)_3$ has volume $0$ \
+  $<==>$ $bf(v)_1 and bf(v)_2 and bf(v)_3 = 0$.
+
+  This gives the idea of a geometric proof to @thm-wedge-lin-indp,
+  although to make it a full proof one would have to more carefully define "volume".
+  But it could be made to work, and could be generalized to any $k$.
+]
 
 == Exercises
 
 In all these exercises, you should assume @thm-wedge-basis.
+
+#exer[
+  Find the unique real number $a$ such that the four points
+  $(1,0,0)$, $(0,2,0)$, $(0,0,3)$ and $(4,0,a)$ all lie on the same plane in $RR^3$.
+]
 
 #exerstar[
   For a field trip, $n$ kindergarteners sit in on a college lecture, each holding a name tag.
