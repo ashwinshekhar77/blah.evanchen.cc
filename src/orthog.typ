@@ -49,10 +49,10 @@ This is no loss of generality:
   Let $V subset.eq RR^n$ be a subspace.
   Then it has an orthonormal basis.
 ] <thm-gram-schmidt>
-#proof[Sketch of proof][
+#proof[(Sketch)][
   One constructs the orthonormal basis explicitly from any basis
   $bf(v)_1$, ..., $bf(v)_m$ of $V$.
-  Define $op("proj")_(bf(u)) (bf(w)) = (bf(w) dot bf(u)) / (bf(u) dot bf(u)) bf(u)$.
+  Define $op("proj")_(bf(u)) (bf(w)) = (bf(w) dot bf(u)) / (bf(u) dot bf(u)) bf(u)$. One may scale the $\bf(u)_i$ to have norm $1$.
   Then recursively define
   $
     bf(u)_1 &= bf(v)_1 \
