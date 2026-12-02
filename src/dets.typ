@@ -63,6 +63,10 @@ and always get the same number no matter which one you pick.
 
 == Examples of determinant calculation
 
+#todo[$x+y+z=0$ plane]
+
+#todo[$PP_2 -> PP_2$ by $x |-> x+1$]
+
 #example(title: [The determinant of a $2 times 2$ matrix])[
   For $V = RR^2$ with standard basis $bf(e)_1$ and $bf(e)_2$, let
   $ T = mat(a, c; b, d). $
@@ -88,7 +92,6 @@ and always get the same number no matter which one you pick.
     &+ a_(31) a_(12) a_(23) - a_(31) a_(22) a_(13).  $
 ] <exer-3x3-bash>
 
-#todo[$PP_2 -> PP_2$ by $x |-> x+1$]
 
 == The determinant is multiplicative
 

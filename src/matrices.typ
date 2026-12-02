@@ -264,6 +264,36 @@ As an aside, this should explain why matrix multiplication is associative but no
 
 == Example: trig addition formula
 
+I want to now convince you that the work we've done so far can be used to prove
+non-obvious results, so here is one.
+Work in $RR^2$, and consider two angles $alpha$ and $beta$.
+The following fact is obvious:
+
+$ ("Rotation by" alpha + beta) = ("Rotation by" alpha) compose ("Rotation by" beta). $
+
+That is, if I rotate a point in $RR^2$ by $beta$ (counterclockwise, around the origin),
+and then rotate it again by $alpha$,
+that's the same as rotating by $alpha + beta$.
+
+However, if we encode this fact with the matrix shorthand,
+it says something that is no longer obvious.
+Namely:
+
+$ mat(cos(alpha + beta), cos(alpha + beta + 90 degree); sin(alpha + beta), sin(alpha + beta + 90 degree))
+  = mat(cos alpha, cos(alpha + 90 degree); sin alpha, sin(alpha + 90 degree))
+  mat(cos beta, cos(beta + 90 degree); sin beta, sin(beta + 90 degree)) $
+
+If we do matrix multiplication on the right-hand side, we get real content:
+
+#exer[
+  Use the previous displayed equation to prove that
+  $ cos(alpha+beta) &= cos alpha cos beta - sin alpha sin beta \
+    sin(alpha + beta) &= cos alpha sin beta + sin alpha cos beta. $
+]
+
+So the trig addition formulas you might have learned in high school
+actually are a free consequence of the work we've done up until now.
+
 == Example: matrix powers (reprise)
 
 == General vector spaces
