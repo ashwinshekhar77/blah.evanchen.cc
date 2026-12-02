@@ -448,24 +448,80 @@ In analogy to earlier, @thm-2-wedge-basis is true with $2$ replaced by $k$.
   $ dim Lam^k V = binom(n,k). $
 ] <thm-wedge-basis>
 
-
-Again, we will have to defer the proof to @ch-pfwedge.
+Again, we will have to defer the proof to @ch-pfwedge:
+this is a difficult proof and requires ideas we haven't introduced yet.
 
 == Linear independence via the wedge product
+
+One nice theoretical perk of the wedge product is that
+it actually lets us interpret linear independence in the following way.
 
 #thm[
   Let $bf(v)_1$, ..., $bf(v)_k$ be vectors in an $n$-dimensional vector space $V$.
   The vectors are linearly independent if and only if in $Lam^k V$ we have
   $ bf(v)_1 and bf(v)_2 and ... and bf(v)_k != 0. $
+] <thm-wedge-lin-indp>
+
+I want to stress that this is _not_ always a practical computational result.
+But it's good to know conceptually this is true.
+
+#example[
+  In $RR^3$, consider the following three vectors:
+  $ bf(v)_1 = vec(1,2,3), #h(2em)
+    bf(v)_2 = vec(4,5,6), #h(2em)
+    bf(v)_3 = vec(7,8,9). $
+  Because $bf(v)_2$ is actually just the average of $bf(v)_1$ and $bf(v)_3$,
+  these vectors are linearly dependent.
+  Thus, if we compute the wedge product of these three vectors,
+  @thm-wedge-lin-indp predicts it will equal $0$.
+
+  Let's grind that calculation out and see.
+  We need to evaluate
+  $ (bf(e)_1 + 2 bf(e)_2 + 3 bf(e)_3)
+    and (4 bf(e)_1 + 5 bf(e)_2 + 6 bf(e)_3)
+    and (7 bf(e)_1 + 8 bf(e)_2 + 9 bf(e)_3) $
+  and this is the same procedure we've seen several times already:
+  $ bf(e)_1 and 5 bf(e)_2 and 9 bf(e)_3 &= 45 bf(e)_1 and bf(e)_2 and bf(e)_3
+      &= 45 bf(e)_1 and bf(e)_2 and bf(e)_3 & #h(2em) & "(0 swaps needed)" \
+    bf(e)_1 and 6 bf(e)_3 and 8 bf(e)_2 &= 48 bf(e)_1 and bf(e)_3 and bf(e)_2
+      &= -48 bf(e)_1 and bf(e)_2 and bf(e)_3 & #h(2em) & "(1 swap needed)" \
+    2 bf(e)_2 and 4 bf(e)_1 and 9 bf(e)_3 &= 72 bf(e)_2 and bf(e)_1 and bf(e)_3
+      &= -72 bf(e)_1 and bf(e)_2 and bf(e)_3 & #h(2em) & "(1 swap needed)" \
+    2 bf(e)_2 and 6 bf(e)_3 and 7 bf(e)_1 &= 84 bf(e)_2 and bf(e)_3 and bf(e)_1
+      &= 84 bf(e)_1 and bf(e)_2 and bf(e)_3 & #h(2em) & "(2 swaps needed)" \
+    3 bf(e)_3 and 4 bf(e)_1 and 8 bf(e)_2 &= 96 bf(e)_3 and bf(e)_1 and bf(e)_2
+      &= 96 bf(e)_1 and bf(e)_2 and bf(e)_3 & #h(2em) & "(2 swaps needed)" \
+    3 bf(e)_3 and 5 bf(e)_2 and 7 bf(e)_1 &= 105 bf(e)_3 and bf(e)_2 and bf(e)_1
+      &= -105 bf(e)_1 and bf(e)_2 and bf(e)_3 & #h(2em) & "(1 swap needed)". $
+  Adding up the six things gives
+  $ (45 - 48 - 72 + 84 + 96 - 105) bf(e)_1 and bf(e)_2 and bf(e)_3 = 0 $
+  as predicted.
 ]
 
-#todo[examples]
+The previous example might feel stupid because we already know "by eye"
+that the three vectors were dependent,
+because one of the vectors was literally the average of the other two.
+However, linear dependencies might not always be so obvious.
+#exer[
+  Use @thm-wedge-lin-indp to show that
+  $vec(1,3,4)$, $vec(10,1,11)$, $vec(-9,10,1)$
+  are linearly dependent.
+]
+Here, the random choice of numbers makes it hard to see there is a dependence.
+In fact, the dependence is given by
+$ 109 vec(1,3,4) - 37 vec(10,1,11) - 29 vec(-9,10,1) = bf(0) $
+and you probably cannot guess these coefficients just by looking.
+So @thm-wedge-lin-indp is doing some real work here.
+
+This has a geometric interpretation that may be easier to think about.
+For example, if $k = 3$, the idea is that
+
+- $bf(v)_1$, $bf(v)_2$, $bf(v)_3$ are linearly dependent if and only if
+  their span is less tha
 
 == Exercises
 
 In all these exercises, you should assume @thm-wedge-basis.
-
-#todo[some numerical examples, e.g. "find the volume of this parallelepiped"]
 
 #exerstar[
   For a field trip, $n$ kindergarteners sit in on a college lecture, each holding a name tag.
