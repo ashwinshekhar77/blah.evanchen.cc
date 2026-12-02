@@ -387,8 +387,8 @@ you only have to prove one of the two requirements in @propn-basis-iff.
 #propn[50% off all bases if you know the dimension][
   Let $V$ be an $n$-dimensional vector space.
 
-  - If $bf(v)_1$, ..., $bf(v)_n$ are spanning, they they form a basis.
-  - If $bf(v)_1$, ..., $bf(v)_n$ are linearly independent, they they form a basis.
+  - If $bf(v)_1$, ..., $bf(v)_n$ are spanning, they form a basis.
+  - If $bf(v)_1$, ..., $bf(v)_n$ are linearly independent, they form a basis.
 ] <propn-50-off-basis>
 
 #todo[Write proof]
