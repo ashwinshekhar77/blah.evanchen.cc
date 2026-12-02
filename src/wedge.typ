@@ -560,11 +560,11 @@ So @thm-wedge-lin-indp is doing some real work here.
   Let's take $k=3$ and $V = RR^3$ for concreteness;
   then consider the following chain of logic:
 
-  Three vectors $bf(v)_1$, $bf(v)_2$, $bf(v)_3$ are linearly dependent \
-  $<==>$ $op("Span")(bf(v)_1, bf(v)_2, bf(v)_3)$ is contained in a two-dimensional plane \
-  $<==>$ The parallelepiped formed by $bf(v)_1$, $bf(v)_2$, $bf(v)_3$ is degenerate \
-  $<==>$ The parallelepiped formed by $bf(v)_1$, $bf(v)_2$, $bf(v)_3$ has volume $0$ \
-  $<==>$ $bf(v)_1 and bf(v)_2 and bf(v)_3 = 0$.
+  $ &#h(2em) bf(v)_1, bf(v)_2, bf(v)_3 "are linearly dependent" \
+  & <==> op("Span")(bf(v)_1, bf(v)_2, bf(v)_3) "is contained in a 2D plane" \
+  &<==> "The parallelepiped formed by" bf(v)_1, bf(v)_2, bf(v)_3 "is degenerate" \
+  &<==> "The parallelepiped formed by" bf(v)_1, bf(v)_2, bf(v)_3 "has volume" 0 \
+  &<==> bf(v)_1 and bf(v)_2 and bf(v)_3 = 0. $
 
   This gives the idea of a geometric proof to @thm-wedge-lin-indp,
   although to make it a full proof one would have to more carefully define "volume".
